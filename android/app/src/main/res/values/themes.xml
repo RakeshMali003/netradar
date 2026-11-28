@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.NetRadarCompanion" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#22D3EE</item>
+        <item name="colorPrimaryVariant">#0891B2</item>
+        <item name="colorOnPrimary">#070B14</item>
+        <item name="android:windowBackground">#070B14</item>
+        <item name="android:statusBarColor">#0B1120</item>
+    </style>
+</resources>
